@@ -36,7 +36,7 @@ OctoFit Tracker is a three-tier application for a school fitness program. The st
 - Leaderboard approach: Aggregate activity `points` by `team`, join each result to the team name, sort descending by `totalPoints`, and assign 1-based ranks after sorting. Return an empty list when no activity or teams exist.
 - Workout suggestions approach: Resolve the user by decoded email, return a deliberate 404 when absent, and choose workouts whose `focus` matches the user's fitness goal or recent activity pattern. Add a short `reason` that explains the activity or goal match.
 
-## Test plan
+##  Test plan
 
 Commands are run in dependency order: data contracts first, then API contracts, then presentation contracts and builds.
 
